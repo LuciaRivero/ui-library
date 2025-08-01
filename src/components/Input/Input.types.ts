@@ -1,0 +1,1 @@
+// Puedes definir tipos específicos aquí si querés
